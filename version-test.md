@@ -1,3 +1,3 @@
-test version
+test reworked version
 https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository
-![image](https://github.com/glenn-git/WikiAppAT2/assets/85205592/54caf3a3-43fb-40b3-9dcd-86d388016098)
+<img src="https://github.com/glenn-git/WikiAppAT2/assets/85205592/54caf3a3-43fb-40b3-9dcd-86d388016098" width="100" height="100">
